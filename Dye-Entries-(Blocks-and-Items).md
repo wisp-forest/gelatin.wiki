@@ -22,6 +22,12 @@ All that is needed is a base gray scaled texture that will be colored by the Blo
 
 Only Blockstate and Item Models must start with "colored_" combined with the given name for the variant i.e. for Concrete it would be `colored_concrete.json`.
 
+## Grayscaling Block Textures
 
+This API allows for a already existing Texture to be grayscaled and then injected into the Block atlas to allow for easy Block Coloring without creating a new Texture for Colored Blocks
+
+## DyeBlockTool Interface
+
+Todo
 
 
