@@ -1,6 +1,6 @@
 Below are some possible answers to questions you may have with the mod when it comes to using or interacting with items and other such content:
 
-## Gelatin:
+# Gelatin:
 
 ### I keep dying random blocks or entities and would like more control over such, is there anything I can do?
 
@@ -18,7 +18,7 @@ Within the Config, there are options to disable the dyeing of certain things tha
 
 You can add the given mods ID to the Gelatin Blacklist as such will prevent mobs from being Grayscaled and Colorized to prevent issues. Gelatin's method is as compatible as It can be and some mods have issues still with such.
 
-## Jello:
+# Jello:
 
 ### I have concerns about the amount of blocks being added by Jello and worry that it will hurt the performance of my Mod Pack, is there anything I can do?
 
